@@ -1,0 +1,21 @@
+{
+  "name": "loyalty-expert",
+  "version": "1.3.1",
+  "description": "Loyalty-program expertise for AI agents: a free loyalty program audit, program, tier, points, and campaign diagnostics, recommendation craft, member goal setting, tier communications, and vertical lenses.",
+  "author": {
+    "name": "Open Loyalty",
+    "url": "https://www.openloyalty.io"
+  },
+  "license": "MIT",
+  "keywords": [
+    "loyalty",
+    "open-loyalty",
+    "analytics",
+    "tiers",
+    "points",
+    "campaigns",
+    "gamification"
+  ],
+  "homepage": "https://www.openloyalty.io",
+  "repository": "https://github.com/OpenLoyalty/loyalty-expert-skills"
+}
