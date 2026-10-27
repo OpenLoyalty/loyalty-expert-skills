@@ -32,8 +32,6 @@ Aggregated numbers are enough. Leave out names, emails and other personal data.
 | [`actionable-recommendations`](skills/actionable-recommendations/SKILL.md) | Turning a diagnosis into one primary play plus up to two secondary plays |
 | [`member-goal-setting`](skills/member-goal-setting/SKILL.md) | Computing personalized member targets |
 | [`tier-lifecycle-communications`](skills/tier-lifecycle-communications/SKILL.md) | The five-trigger tier communication matrix |
-| [`sports-fan-loyalty-context`](skills/sports-fan-loyalty-context/SKILL.md) | Sports clubs and fan programs |
-| [`regulated-cpg-loyalty-context`](skills/regulated-cpg-loyalty-context/SKILL.md) | Regulated CPG and restricted-advertising categories |
 
 The skills compose: the audit loads the diagnostics and both guardrails it needs, and each skill lists the ones to pull in next.
 

@@ -6,7 +6,7 @@ Ask batch 1, then ask for reports (batch 2), then ask only the questions in batc
 
 | # | Question | Options or default | Powers |
 |---|---|---|---|
-| 1 | What's your company website? | free text | Research: industry, markets, program name and promise, vertical lens |
+| 1 | What's your company website? | free text | Research: industry, markets, program name and promise |
 | 2 | When did the program launch? | Under 6 months · 6–18 months · 1.5–3 years · Over 3 years | Maturity stage, which decides every later judgement |
 | 3 | Which mechanics does it run? (multi-select; recurring promotions count as campaigns, a one-off sign-up offer does not) | Points · Tiers · Campaigns or challenges · Referrals · Paid membership | Which diagnostics to load; which areas appear in the report |
 | 4 | What is the program mainly for? | Acquisition · Purchase frequency · Retention · Basket size · Customer data | Objective the scorecard is judged against. Fallback: "observed development only" |

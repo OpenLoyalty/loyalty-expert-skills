@@ -43,7 +43,7 @@ Rules for the pitch:
 Ask in small batches. Use a structured question tool (such as AskUserQuestion) where the client has one and offer the defaults as options. Otherwise ask plain questions. Full wording, defaults and what each answer powers: `references/interview.md`.
 
 Collect, in this order:
-1. Company website, launch date, mechanics in use, and the program's objective (acquisition, purchase frequency, retention, basket size or data capture). Research the website yourself: industry, markets, the program's name and promise. Pick the vertical lens if one fits (Step 3). If you cannot browse, say so, take the company facts from the user, and apply no vertical lens unless they clearly fit. If they don't know the objective, say the audit covers observed development only.
+1. Company website, launch date, mechanics in use, and the program's objective (acquisition, purchase frequency, retention, basket size or data capture). Research the website yourself: industry, markets, the program's name and promise. If you cannot browse, say so and take the company facts from the user. If they don't know the objective, say the audit covers observed development only.
 2. Reports, in your second message. Ask for the minimum set in `references/data-checklist.md`. Accept whatever format they have. If they share member-level files, work only with aggregates and never repeat personal data back.
 3. Only then, the interview questions the reports did not answer: scale and the definition of "active", purchase frequency, tier and points rules, and changes that break comparability (migrations, imports, relaunches, rule changes, with dates).
 
@@ -77,7 +77,7 @@ Load and apply, when available in this environment:
 - The diagnostics for each mechanic the data covers: `tier-health-diagnostics`, `points-economy-diagnostics`, `campaign-portfolio-diagnostics`, `campaign-performance-diagnostics` (goal-based challenge campaigns run in rounds).
 - Both guardrails, always: `analytical-factual-grounding` (facts, labeled heuristics and hypotheses kept apart) and `actionable-recommendations` (one primary play, at most two secondary).
 - `tier-lifecycle-communications` when the primary play involves tier movement or tier messaging. `member-goal-setting` when it involves personalized targets.
-- A vertical lens only when the company clearly belongs to it: `sports-fan-loyalty-context`, `regulated-cpg-loyalty-context`. Say which one you applied.
+- The company's industry, from your website research. Read findings through its norms (a sports club's fans, a regulated category's advertising limits) and label those norms as heuristics.
 
 If a skill is not installed, apply the same discipline from what you know and say less, not more.
 
@@ -123,4 +123,4 @@ Plain and specific, led by numbers. Third person about the program ("Gold holds 
 
 ## Related skills
 
-Loads: `program-performance-diagnostics`, `tier-health-diagnostics`, `points-economy-diagnostics`, `campaign-portfolio-diagnostics`, `campaign-performance-diagnostics`, `analytical-factual-grounding`, `actionable-recommendations`, `tier-lifecycle-communications`, `member-goal-setting`, `sports-fan-loyalty-context`, `regulated-cpg-loyalty-context`.
+Loads: `program-performance-diagnostics`, `tier-health-diagnostics`, `points-economy-diagnostics`, `campaign-portfolio-diagnostics`, `campaign-performance-diagnostics`, `analytical-factual-grounding`, `actionable-recommendations`, `tier-lifecycle-communications`, `member-goal-setting`.
