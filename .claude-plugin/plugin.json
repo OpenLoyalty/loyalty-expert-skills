@@ -1,7 +1,7 @@
 {
   "name": "loyalty-expert",
-  "version": "1.4.0",
-  "description": "Loyalty-program expertise for AI agents: a free loyalty program audit, program, tier, points, and campaign diagnostics, recommendation craft, member goal setting, and tier communications.",
+  "version": "2.0.0",
+  "description": "Loyalty-program expertise for AI agents: program design and economics, diagnostics for members, tiers, points, rewards, referrals and campaigns, incrementality measurement, program changes and launches, recommendation craft, member goal setting, tier communications, and a free loyalty program audit.",
   "author": {
     "name": "Open Loyalty",
     "url": "https://www.openloyalty.io"
@@ -10,10 +10,15 @@
   "keywords": [
     "loyalty",
     "open-loyalty",
+    "agent-skills",
     "analytics",
     "tiers",
     "points",
+    "rewards",
+    "referrals",
     "campaigns",
+    "retention",
+    "incrementality",
     "gamification"
   ],
   "homepage": "https://www.openloyalty.io",

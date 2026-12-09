@@ -5,19 +5,22 @@
     "url": "https://www.openloyalty.io"
   },
   "metadata": {
-    "description": "Loyalty-program expert skills for Claude Code and other Agent Skills-compatible agents"
+    "description": "Open-source (MIT) loyalty-program expert skills for Claude Code and other Agent Skills-compatible agents"
   },
   "plugins": [
     {
       "name": "loyalty-expert",
-      "description": "Loyalty-program expertise for AI agents: a free loyalty program audit, program, tier, points, and campaign diagnostics, recommendation craft, member goal setting, and tier communications.",
-      "version": "1.4.0",
+      "description": "Loyalty-program expertise for AI agents: program design and economics, diagnostics for members, tiers, points, rewards, referrals and campaigns, incrementality measurement, program changes and launches, recommendation craft, member goal setting, tier communications, and a free loyalty program audit.",
+      "version": "2.0.0",
       "source": "./",
       "tags": [
         "loyalty",
         "open-loyalty",
-        "analytics"
-      ]
+        "analytics",
+        "retention",
+        "agent-skills"
+      ],
+      "license": "MIT"
     }
   ]
 }
